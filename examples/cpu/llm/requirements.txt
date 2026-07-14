@@ -2,7 +2,7 @@ accelerate
 datasets==2.21.0
 sentencepiece
 mkl
-protobuf==6.31.1
+protobuf==6.33.5
 transformers_stream_generator
 tiktoken
 unzip
